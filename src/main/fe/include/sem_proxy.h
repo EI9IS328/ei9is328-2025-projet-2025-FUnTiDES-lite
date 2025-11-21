@@ -76,6 +76,8 @@ class SEMproxy
    */
   float find_cfl_dt(float cfl_factor);
 
+  void saveMetrics(std::chrono::system_clock::time_point compute_tp,
+                            std::chrono::system_clock::time_point output_tp);
 
  private:
   int i1 = 0;
